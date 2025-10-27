@@ -1,0 +1,17 @@
+Flask==3.0.0
+# Use pandas 2.1.4 on non-Windows (matches Docker Python 3.9); newer on Windows for Python 3.12+
+pandas==2.1.4; platform_system != "Windows"
+pandas==2.3.3; platform_system == "Windows"
+Flask-SQLAlchemy==3.1.1
+Flask-Login==0.6.3
+Werkzeug==3.0.1
+# Matplotlib version varies by OS/Python
+matplotlib==3.7.1; platform_system != "Windows"
+matplotlib>=3.9.0; platform_system == "Windows"
+seaborn==0.13.2
+# Use mysqlclient on non-Windows, PyMySQL on Windows
+mysqlclient==2.2.1; platform_system != "Windows"
+PyMySQL==1.1.0; platform_system == "Windows"
+# Upgrade SQLAlchemy for Python 3.13 compatibility
+SQLAlchemy>=2.0.36,<2.1
+

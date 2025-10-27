@@ -1,0 +1,8 @@
+name,description,quantity,price,category,low_stock_threshold
+MAIN GLASSES (LEFT),No description,22,999,Glass Parts,5
+SIDE GLASSES,No description,20,500,Glass Parts,10
+RUBBER BEADING,No description,11010,200,Rubber Parts,10
+ENGINE OIL,No description,30,700,Oils and Lubricants,10
+BS6 FILTERS,No description,20,400,Filters,10
+FRONT ENGINE BID,No description,20,100,Engine Parts,10
+BREAK PIPES (BACK),No description,10,100,Brake System,5
